@@ -18,10 +18,14 @@ An interactive Power BI dashboard analyzing retail orders: sales, profit, quanti
 - Filters: category, city, payment method and year
 
 ## Data
-Retail orders dataset (order date, customer, region, city, category, product, quantity, price, discount, sales, profit, payment mode). The cleaned file is orders_cleaned.csv.
+Retail orders dataset (order date, customer, region, city, category, product, quantity, price, discount, sales, profit, payment mode). The cleaned file is orders_cleaned.csv. 
+
+## SQL analysis
+The same dataset is analysed in SQL Server (SalesDB). See queries.sql for 7 queries covering sales by category, profit by region, top customers by profit and the monthly sales trend
 
 ## Tools
-Power BI (DAX measures, custom layout and background)
+Power BI (DAX measures, custom layout and background), SQL Server (SSMS, aggregation queries)
 
 ## Author
 Abdelrhman Mohamed, Business Information Systems graduate
+
